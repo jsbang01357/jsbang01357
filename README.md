@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <b>English</b> · <a href="https://github.com/jsbang01357/jsbang01357/blob/main/README.ko.md">한국어</a>
+</p>
+
+<p align="center">
   <a href="https://jisong.dev/en/"><b>jisong.dev</b></a> ·
   <a href="https://medicalframe.ai/">MedicalFrame</a> ·
   <a href="https://orcid.org/0009-0001-5671-3814">ORCID</a> ·
